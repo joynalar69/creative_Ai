@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হ্যান্ড রাইটিং কোর্স | Creative AI Institute</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: { DEFAULT: '#4F46E5', dark: '#3730A3', light: '#EEF2FF' },
+              ink: '#0F172A',
+              amber: { DEFAULT: '#F59E0B' },
+              pinkx: { DEFAULT: '#EC4899' },
+              tealx: { DEFAULT: '#0D9488' },
+              skyx: { DEFAULT: '#0EA5E9' },
+              violetx: { DEFAULT: '#8B5CF6' }
+            },
+            fontFamily: { bangla: ['SolaimanLipi','Hind Siliguri','sans-serif'] }
+          }
+        }
+      }
+    </script>
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo" onclick="location.href='../index.html'">
+                <img src="../image/logo.png" alt="Logo" class="logo-img" onerror="this.src='https://via.placeholder.com/50/4F46E5/white?text=CAI'">
+                <div class="logo-text">
+                    <h1>ক্রিয়েটিভ এআই ইন্সটিটিউট</h1>
+                    <p>ডিজিটাল দক্ষতা ও একাডেমিক উৎকর্ষের বিশ্বস্ত কেন্দ্র</p>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="../index.html"><i class="fas fa-home"></i> হোম</a>
+                <a href="../certificate.html"><i class="fas fa-certificate"></i> সার্টিফিকেট</a>
+                <div class="dropdown">
+                    <button class="dropbtn"><i class="fas fa-book-open"></i> সকল কোর্স <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-content">
+                        <a href="kids-computer.html"><i class="fas fa-child"></i> কিডস কম্পিউটার</a>
+                        <a href="basic-office.html"><i class="fas fa-laptop"></i> বেসিক অফিস</a>
+                        <a href="professional-office.html"><i class="fas fa-chart-line"></i> প্রফেশনাল অফিস</a>
+                        <a href="graphic-design.html"><i class="fas fa-palette"></i> গ্রাফিক্স ডিজাইন</a>
+                        <a href="web-development.html"><i class="fas fa-code"></i> ওয়েব ডিজাইন ও ডেভেলপমেন্ট</a>
+                        <a href="digital-marketing.html"><i class="fas fa-bullhorn"></i> ডিজিটাল মার্কেটিং</a>
+                        <a href="professional-ai.html"><i class="fas fa-robot"></i> প্রফেশনাল এ.আই</a>
+                        <a href="academic-coaching.html"><i class="fas fa-chalkboard-user"></i> একাডেমিক কোচিং</a>
+                        <a href="hsc-ict.html"><i class="fas fa-book"></i> এইচএসসি আইসিটি</a>
+                        <a href="hand-writing.html"><i class="fas fa-pen-fancy"></i> হ্যান্ড রাইটিং</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<!-- কোর্স হিরো সেকশন -->
+<section class="course-detail-hero">
+    <div class="container">
+        <h1><i class="fas fa-pen-fancy"></i> হ্যান্ড রাইটিং কোর্স</h1>
+        <p>বাংলা, ইংরেজি, গণিত ও আরবি — সবগুলো লিপিতে সুন্দর, স্পষ্ট ও দ্রুত হাতের লেখা রপ্ত করুন</p>
+        <div class="info-bar">
+            <div class="info-item"><i class="fas fa-calendar-week"></i> সপ্তাহে ২টি ক্লাস</div>
+            <div class="info-item"><i class="fas fa-calendar-day"></i> শুক্রবার ও শনিবার</div>
+            <div class="info-item"><i class="fas fa-language"></i> ৪টি ভাষা/লিপি</div>
+            <div class="info-item"><i class="fas fa-certificate"></i> সার্টিফিকেট প্রদান</div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <!-- স্ট্যাটিস্টিকস -->
+    <div class="stat-grid">
+        <div class="stat-card"><i class="fas fa-calendar-week"></i><h3>২টি</h3><p>সাপ্তাহিক ক্লাস</p></div>
+        <div class="stat-card"><i class="fas fa-language"></i><h3>৪টি</h3><p>ভাষা/লিপি অনুশীলন</p></div>
+        <div class="stat-card"><i class="fas fa-child"></i><h3>সকল</h3><p>বয়সের শিক্ষার্থী</p></div>
+        <div class="stat-card"><i class="fas fa-certificate"></i><h3>সরকার</h3><p>অনুমোদিত সার্টিফিকেট</p></div>
+    </div>
+
+    <!-- Quick Navigation -->
+    <div class="quicknav">
+        <a href="#overview" class="quicknav-chip"><i class="fas fa-info-circle"></i> কোর্স ওভারভিউ</a>
+        <a href="#schedule" class="quicknav-chip"><i class="fas fa-calendar-alt"></i> সাপ্তাহিক রুটিন</a>
+        <a href="#languages" class="quicknav-chip"><i class="fas fa-language"></i> যেসব ভাষায় শেখানো হয়</a>
+        <a href="#certificate" class="quicknav-chip"><i class="fas fa-certificate"></i> সার্টিফিকেট ও সুবিধা</a>
+    </div>
+
+    <!-- ওভারভিউ -->
+    <div id="overview" class="blog-block">
+        <h2 class="blog-heading"><i class="fas fa-info-circle"></i> কোর্স ওভারভিউ</h2>
+        <div class="course-detail-card">
+            <div class="course-overview">
+                <div class="overview-item"><i class="fas fa-calendar-week"></i><h4>ক্লাস সংখ্যা</h4><p>সপ্তাহে ২ দিন</p></div>
+                <div class="overview-item"><i class="fas fa-calendar-day"></i><h4>ক্লাসের দিন</h4><p>শুক্র ও শনিবার</p></div>
+                <div class="overview-item"><i class="fas fa-clock"></i><h4>ক্লাস সময়</h4><p>সকাল ১০টা - ১২টা / বিকাল ৪টা - ৬টা</p></div>
+                <div class="overview-item"><i class="fas fa-certificate"></i><h4>সার্টিফিকেট</h4><p>সরকার অনুমোদিত</p></div>
+            </div>
+
+            <div class="course-benefits">
+                <h3><i class="fas fa-gem"></i> এই কোর্সে যা শেখানো হয়</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> সঠিক কলম ধরা, বসার ভঙ্গি ও লেখার মৌলিক নিয়ম</li>
+                    <li><i class="fas fa-check-circle"></i> বাংলা হাতের লেখা — অক্ষর গঠন, যুক্তাক্ষর ও দ্রুত লেখার কৌশল</li>
+                    <li><i class="fas fa-check-circle"></i> ইংরেজি হাতের লেখা — Cursive ও Print উভয় স্টাইল</li>
+                    <li><i class="fas fa-check-circle"></i> গণিতের সংখ্যা ও অংক সুন্দরভাবে লেখার অনুশীলন</li>
+                    <li><i class="fas fa-check-circle"></i> আরবি হাতের লেখা — হরফ পরিচিতি ও সঠিক লিখনরীতি</li>
+                    <li><i class="fas fa-check-circle"></i> নিয়মিত অনুশীলন শিট ও ব্যক্তিগত ফিডব্যাক</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="#" onclick="downloadBrochure('hand-writing')" class="download-btn">
+                    <i class="fas fa-download"></i> কোর্স আউটলাইন ডাউনলোড করুন (PDF)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- সাপ্তাহিক রুটিন -->
+    <div id="schedule" class="blog-block">
+        <h2 class="blog-heading"><i class="fas fa-calendar-alt"></i> সাপ্তাহিক ক্লাস রুটিন</h2>
+        <div class="course-detail-card">
+            <p style="color: var(--gray); margin-bottom: 20px;">প্রতি সপ্তাহে মোট <strong>২টি ক্লাস</strong> অনুষ্ঠিত হয় — <strong>শুক্রবার</strong> ও <strong>শনিবার</strong>। প্রতিটি ক্লাসে ভাষাভিত্তিক হাতের লেখা অনুশীলন করানো হয়।</p>
+            <div class="schedule-wrap">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-calendar-day"></i> দিন</th>
+                            <th><i class="fas fa-clock"></i> সময়</th>
+                            <th><i class="fas fa-book-open"></i> বিষয়/লিপি</th>
+                            <th><i class="fas fa-bullseye"></i> ফোকাস</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="day-badge"><i class="fas fa-star"></i> শুক্রবার</span></td>
+                            <td>সকাল ১০টা - ১২টা</td>
+                            <td>বাংলা ও ইংরেজি</td>
+                            <td>অক্ষর গঠন, যুক্তাক্ষর ও Cursive লেখা অনুশীলন</td>
+                        </tr>
+                        <tr>
+                            <td><span class="day-badge"><i class="fas fa-star"></i> শনিবার</span></td>
+                            <td>সকাল ১০টা - ১২টা</td>
+                            <td>গণিত ও আরবি</td>
+                            <td>সংখ্যা লেখা, অংক ও আরবি হরফ অনুশীলন</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="color: var(--gray); margin-top: 16px; font-size: 0.9rem;"><i class="fas fa-circle-info" style="color: var(--primary);"></i> সান্ধ্যকালীন ব্যাচও (বিকাল ৪টা - ৬টা) উপলব্ধ — বিস্তারিত জানতে যোগাযোগ করুন।</p>
+        </div>
+    </div>
+
+    <!-- ভাষাসমূহ -->
+    <div id="languages" class="blog-block">
+        <h2 class="blog-heading"><i class="fas fa-language"></i> যেসব ভাষা/লিপিতে শেখানো হয়</h2>
+        <div class="course-detail-card">
+            <div class="subject-chip-row">
+                <span class="subject-chip c1"><i class="fas fa-font"></i> বাংলা হাতের লেখা</span>
+                <span class="subject-chip c5"><i class="fas fa-font"></i> ইংরেজি হাতের লেখা</span>
+                <span class="subject-chip c3"><i class="fas fa-calculator"></i> গণিত (সংখ্যা ও অংক)</span>
+                <span class="subject-chip c2"><i class="fas fa-moon"></i> আরবি হাতের লেখা</span>
+            </div>
+
+            <div class="software-grid" style="margin-top: 30px;">
+                <div class="software-card">
+                    <i class="fas fa-a"></i>
+                    <h4>বাংলা</h4>
+                    <p>স্বরবর্ণ, ব্যঞ্জনবর্ণ ও যুক্তাক্ষর সহ সুন্দর বাংলা হস্তলিপি</p>
+                </div>
+                <div class="software-card">
+                    <i class="fas fa-font"></i>
+                    <h4>ইংরেজি</h4>
+                    <p>Print ও Cursive স্টাইলে পরিষ্কার ইংরেজি হস্তলিপি</p>
+                </div>
+                <div class="software-card">
+                    <i class="fas fa-calculator"></i>
+                    <h4>গণিত</h4>
+                    <p>সংখ্যা ও গাণিতিক চিহ্ন সঠিক ও পরিপাটিভাবে লেখা</p>
+                </div>
+                <div class="software-card">
+                    <i class="fas fa-moon"></i>
+                    <h4>আরবি</h4>
+                    <p>আরবি হরফ পরিচিতি ও প্রাথমিক আরবি হস্তলিপি অনুশীলন</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- সার্টিফিকেট ও সুবিধা -->
+    <div id="certificate" class="blog-block">
+        <h2 class="blog-heading"><i class="fas fa-certificate"></i> সার্টিফিকেট ও সুবিধা</h2>
+        <div class="course-detail-card">
+            <div class="course-benefits">
+                <h3><i class="fas fa-certificate"></i> কোর্স শেষে যা পাবেন</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> সরকার অনুমোদিত সার্টিফিকেট</li>
+                    <li><i class="fas fa-check-circle"></i> প্রতি সপ্তাহে ব্যক্তিগত মূল্যায়ন ও ফিডব্যাক</li>
+                    <li><i class="fas fa-check-circle"></i> চার ভাষায় সুস্পষ্ট ও পরিপাটি হস্তলিপি দক্ষতা</li>
+                    <li><i class="fas fa-check-circle"></i> ছোট ব্যাচ সাইজ, প্রতিটি শিক্ষার্থীর প্রতি বাড়তি যত্ন</li>
+                    <li><i class="fas fa-check-circle"></i> শিশু থেকে প্রাপ্তবয়স্ক — সব বয়সের জন্য উপযোগী</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ব্যাক টু হোম বাটন -->
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="../index.html" class="btn-primary" style="text-decoration: none;"><i class="fas fa-arrow-left"></i> সকল কোর্স দেখুন</a>
+    </div>
+</div>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ক্রিয়েটিভ এআই ইন্সটিটিউট</h3>
+                <p>ডিজিটাল দক্ষতা ও একাডেমিক উৎকর্ষের বিশ্বস্ত কেন্দ্র</p>
+                <div class="social-links-footer">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>দ্রুত লিংক</h3>
+                <p><a href="../index.html">হোম</a></p>
+                <p><a href="../certificate.html">সার্টিফিকেট ভেরিফাই</a></p>
+            </div>
+            <div class="footer-col">
+                <h3>যোগাযোগ</h3>
+                <p><i class="fas fa-phone"></i> +8801679338669</p>
+                <p><i class="fas fa-envelope"></i> creativeaibd01@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> ফরিদগঞ্জ, চাঁদপুর</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ২০২৬ ক্রিয়েটিভ এআই ইন্সটিটিউট — সর্বস্বত্ব সংরক্ষিত</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
